@@ -21,3 +21,5 @@ uv venv --python 3.13
 . .venv/bin/activate
 uv sync --all-extras
 pre-commit install --install-hooks -t pre-commit -t commit-msg
+
+
